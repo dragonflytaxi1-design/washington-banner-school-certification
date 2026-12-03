@@ -1,0 +1,4 @@
+interface:
+  display_name: "Special Olympics eLearning"
+  short_description: "Research official inclusive-sport learning"
+  default_prompt: "Use $special-olympics-elearn to research official Special Olympics learning and synthesize PLAY content opportunities."

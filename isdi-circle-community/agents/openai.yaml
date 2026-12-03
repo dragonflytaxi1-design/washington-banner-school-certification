@@ -1,0 +1,4 @@
+interface:
+  display_name: "ISDI Circle Community"
+  short_description: "Mine ISDI signals for adaptive-sports ideas"
+  default_prompt: "Use $isdi-circle-community to research ISDI community signals and build read-only PLAY content ideas for inclusive and adaptive sports."
