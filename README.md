@@ -25,6 +25,7 @@ The current matrix represents all 39 Washington counties using four working stat
 - [`isdi-circle-community/`](isdi-circle-community/) — read-only ISDI community discovery skill
 - [`special-olympics-elearn/`](special-olympics-elearn/) — Special Olympics learning-resource research skill
 - [`PLAYBOOKS.md`](PLAYBOOKS.md) — repeatable discovery and synthesis workflows
+- [`BACKLOG.md`](BACKLOG.md) — project dependencies and workflow improvements
 
 ## Research guardrails
 
