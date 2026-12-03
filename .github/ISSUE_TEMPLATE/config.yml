@@ -1,0 +1,6 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Contribution and evidence requirements
+    url: https://github.com/dragonflytaxi1-design/washington-banner-school-certification/blob/main/CONTRIBUTING.md
+    about: Review evidence, privacy, and agent contribution requirements before opening an issue.
+

@@ -24,11 +24,26 @@ Do not infer that a school is non-Banner merely because it is absent from a sing
 
 ## Pull-request guidance
 
+- Start with one issue using the research or data change template.
+- Use a short-lived `data/`, `skill/`, `viz/`, `workflow/`, or `fix/` branch.
 - Keep one research question or data correction per pull request.
 - Describe changed rows and the supporting evidence.
 - Preserve uncertainty labels when evidence is incomplete.
 - Do not add credentials, private student information, or unpublished school contacts.
 - Do not add automated posting, commenting, or outreach behavior.
+- Complete the pull-request template and report validation results.
+
+See [`docs/SDLC.md`](docs/SDLC.md) for lifecycle gates and visualization release criteria.
+
+## Local validation
+
+Run before requesting review:
+
+```bash
+python3 scripts/validate_repository.py
+./validate-skills.sh
+git diff --check
+```
 
 ## Agent contributions
 

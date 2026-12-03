@@ -26,6 +26,7 @@ The current matrix represents all 39 Washington counties using four working stat
 - [`special-olympics-elearn/`](special-olympics-elearn/) — Special Olympics learning-resource research skill
 - [`PLAYBOOKS.md`](PLAYBOOKS.md) — repeatable discovery and synthesis workflows
 - [`BACKLOG.md`](BACKLOG.md) — project dependencies and workflow improvements
+- [`docs/SDLC.md`](docs/SDLC.md) — planning, evidence, implementation, validation, review, and release workflow
 
 ## Research guardrails
 
@@ -38,6 +39,14 @@ The current matrix represents all 39 Washington counties using four working stat
 ## Contributing
 
 See [`CONTRIBUTING.md`](CONTRIBUTING.md) before proposing corrections, new school evidence, or automation changes.
+
+All changes follow the [repository SDLC](docs/SDLC.md). Validate a proposed change with:
+
+```bash
+python3 scripts/validate_repository.py
+./validate-skills.sh
+git diff --check
+```
 
 ## License
 
