@@ -3,7 +3,7 @@
 An open research and coordination project for tracking Special Olympics Unified Champion School® National Banner readiness across Washington State equipping volunteers with the resources necessary to apply for banner recognition through the Special Olympics.
 
 The project was created to assist Mercer Island High School in King County with the scaffolding for banner recognition in 2027.
-The project is designed to support evidence gathering, county-level coverage analysis, building out repeatable research playbooks, and future agent-assisted contributions through community based crowdsourcing.
+The project is designed to support evidence gathering, county-level coverage analysis, and contributions from community volunteers.
 
 ## Current visualization
 
@@ -34,7 +34,7 @@ The current matrix represents all 39 Washington counties using four working stat
 
 ## Contributing
 
-See [`CONTRIBUTING.md`](CONTRIBUTING.md) before proposing corrections, new school evidence, or automation changes.
+See [`CONTRIBUTING.md`](CONTRIBUTING.md) before proposing corrections, new school evidence, or visualization improvements.
 
 ## License
 
