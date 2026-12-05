@@ -1,5 +1,5 @@
 name: Research or data change
-description: Propose one evidence-backed change to the school matrix, skills, playbooks, or visualization.
+description: Propose one evidence-backed change to the school matrix or visualization.
 title: "[Research]: "
 labels:
   - research
@@ -14,7 +14,6 @@ body:
       label: Change class
       options:
         - Research data
-        - Skill or playbook
         - Visualization
         - Workflow
         - Corrective fix

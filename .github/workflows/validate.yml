@@ -22,19 +22,20 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-
-      - name: Install uv
-        uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9 # v9.0.0
         with:
-          version: "0.13.12"
-          enable-cache: true
+          fetch-depth: 0
+          persist-credentials: false
 
       - name: Validate repository data and structure
         run: python3 scripts/validate_repository.py
 
-      - name: Validate Codex skills
-        run: ./validate-skills.sh
-
       - name: Check whitespace
-        run: git diff --check "$(git hash-object -t tree /dev/null)" HEAD
-
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [[ "${EVENT_NAME}" == "pull_request" ]]; then
+            git diff --check "${PR_BASE_SHA}"...HEAD
+          else
+            git show --check --format= --no-renames HEAD
+          fi
