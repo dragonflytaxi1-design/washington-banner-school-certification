@@ -1,6 +1,6 @@
 # Software and Data Development Lifecycle
 
-This repository uses a lightweight SDLC for research data, Codex skills, playbooks, and Tableau-supporting assets. The process favors traceability and review over ceremony.
+This repository uses a lightweight SDLC for research data and Tableau assets. The process favors traceability and review over ceremony.
 
 ## Lifecycle
 
@@ -8,9 +8,9 @@ This repository uses a lightweight SDLC for research data, Codex skills, playboo
 | --- | --- | --- |
 | 1. Plan | One scoped issue with the research question, affected artifact, evidence need, and acceptance criteria | Scope is small enough for one pull request; privacy and authorization limits are explicit |
 | 2. Research | Source log with URL, organization, date checked, established fact, and uncertainty | Claims are reproducible; private ISDI material is anonymized and not copied into the repository |
-| 3. Design | Proposed row, playbook, skill, or visualization change and its validation approach | Status vocabulary, schema impact, and downstream Tableau impact are understood |
+| 3. Design | Proposed data or visualization change and its validation approach | Status vocabulary, schema impact, and downstream Tableau impact are understood |
 | 4. Implement | A focused branch and minimal change set | No credentials, private member content, student data, posting actions, or unrelated changes are present |
-| 5. Verify | Local validation results and manual evidence review | Repository checks and skill validation pass; CSV and links are reviewed in context |
+| 5. Verify | Local validation results and manual evidence review | Repository validation passes; CSV and links are reviewed in context |
 | 6. Review | Pull request using the repository template | Evidence supports every factual change; uncertainty remains labeled; reviewer approves |
 | 7. Release | Merge to `main`, release note when material, and refreshed visualization when applicable | `main` is green; published artifacts cite the matching commit or data date |
 | 8. Operate | Backlog item or corrective issue for defects, drift, and workflow dependencies | Lessons are captured and prioritized for the next iteration |
@@ -18,7 +18,6 @@ This repository uses a lightweight SDLC for research data, Codex skills, playboo
 ## Change classes
 
 - **Research data:** county, school, recognition, readiness, or evidence changes.
-- **Skills and playbooks:** discovery, extraction, synthesis, and agent instructions.
 - **Visualization:** Tableau workbook, embed, field mapping, status colors, and publication notes.
 - **Workflow:** validation, CI, templates, dependency management, and repository governance.
 
@@ -30,7 +29,6 @@ Use short-lived branches named for their intent:
 
 ```text
 data/<county-or-school>
-skill/<skill-and-change>
 viz/<visual-change>
 workflow/<process-change>
 fix/<defect>
@@ -45,7 +43,7 @@ Pull requests should:
 5. Report validation commands and results.
 6. Explain any Tableau refresh or publication requirement.
 
-Direct changes to `main` should be reserved for repository bootstrap or an urgent correction. Configure branch protection after the first successful push so pull requests and the `validate` check are required.
+Direct changes to `main` should be reserved for repository bootstrap or an urgent correction. Configure branch protection after the first successful push so pull requests and the `Repository and skills` check are required.
 
 ## Validation gates
 
@@ -53,11 +51,10 @@ Run before requesting review:
 
 ```bash
 python3 scripts/validate_repository.py
-./validate-skills.sh
 git diff --check
 ```
 
-The automated workflow repeats repository and skill validation on pull requests and pushes to `main`. Validation is intentionally read-only and uses no repository secrets.
+The automated workflow repeats county matrix and whitespace validation on pull requests and pushes to `main`. Validation is intentionally read-only and uses no repository secrets.
 
 Manual review remains required for:
 
@@ -92,8 +89,6 @@ When the CSV changes materially:
 
 - Do not commit secrets or authentication state.
 - Pin CI actions to immutable commit SHAs and annotate their release versions.
-- Keep Python tooling isolated with `uv`; do not modify system Python.
-- Record missing publishing or environment configuration in `BACKLOG.md`.
 - Review dependency updates as workflow changes, including the validation evidence.
 
 ## Incident and correction path
@@ -105,4 +100,3 @@ For an inaccurate public claim or exposed private information:
 3. Correct the source data and any derived visualization.
 4. Re-run validation and obtain review.
 5. Document impact, correction date, and prevention action.
-

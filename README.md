@@ -2,7 +2,7 @@
 
 An open research and coordination project for tracking Special Olympics Unified Champion School® National Banner readiness across Washington State equipping volunteers with the resources necessary to apply for banner recognition through the Special Olympics.
 
-The project was created to assist Mercer Island High School in King County with the scaffolding for banner recognition in 2027. 
+The project was created to assist Mercer Island High School in King County with the scaffolding for banner recognition in 2027.
 The project is designed to support evidence gathering, county-level coverage analysis, building out repeatable research playbooks, and future agent-assisted contributions through community based crowdsourcing.
 
 ## Current visualization
@@ -14,7 +14,7 @@ The project is designed to support evidence gathering, county-level coverage ana
 The current matrix represents all 39 Washington counties using four working statuses:
 
 - `2027 priority target` - blue dot
-- `Verified 2026 Banner` - current county with a school displaying a Champion banner 
+- `Verified 2026 Banner` - current county with a school displaying a Champion banner
 - `Other Banner evidence—verify` - data points needing research for banner status
 - `Inventory pending` - data points needing research for banner status
 
@@ -23,8 +23,6 @@ The current matrix represents all 39 Washington counties using four working stat
 - [`washington_banner_school_county_matrix.csv`](washington_banner_school_county_matrix.csv) — county research matrix and action queue
 - [`tableau/README.md`](tableau/README.md) — Tableau visualization notes
 - [`tableau/embed.html`](tableau/embed.html) — interactive embed suitable for GitHub Pages
-- [`isdi-circle-community/`](isdi-circle-community/) — read-only ISDI community discovery skill
-- [`special-olympics-elearn/`](special-olympics-elearn/) — Special Olympics learning-resource research skill
 
 ## Research guardrails
 
@@ -41,4 +39,3 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) before proposing corrections, new schoo
 ## License
 
 No license has been selected yet. Until one is added, normal copyright restrictions apply.
-

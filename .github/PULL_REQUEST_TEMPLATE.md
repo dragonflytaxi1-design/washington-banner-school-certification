@@ -7,7 +7,6 @@ Closes #
 ## Change class
 
 - [ ] Research data
-- [ ] Skill or playbook
 - [ ] Visualization
 - [ ] Workflow
 - [ ] Corrective fix
@@ -23,7 +22,6 @@ Closes #
 ## Validation
 
 - [ ] `python3 scripts/validate_repository.py`
-- [ ] `./validate-skills.sh`
 - [ ] `git diff --check`
 - [ ] Tableau refresh and visual inspection completed, or not applicable
 
@@ -35,5 +33,5 @@ Closes #
 
 ## Release notes
 
-<!-- State whether the CSV, Tableau visualization, embed, playbooks, or skills require publication or follow-up. -->
+<!-- State whether the CSV, Tableau visualization, or embed require publication or follow-up. -->
 

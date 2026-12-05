@@ -33,11 +33,7 @@ ALLOWED_STATUSES = {
 REQUIRED_PATHS = [
     ROOT / "README.md",
     ROOT / "CONTRIBUTING.md",
-    ROOT / "PLAYBOOKS.md",
-    ROOT / "BACKLOG.md",
     ROOT / "docs" / "SDLC.md",
-    ROOT / "isdi-circle-community" / "SKILL.md",
-    ROOT / "special-olympics-elearn" / "SKILL.md",
 ]
 
 
